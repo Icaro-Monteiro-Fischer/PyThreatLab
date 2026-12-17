@@ -1,0 +1,3 @@
+Seus arquivos foram criptografados!
+Envie um bitcoin para o endereco x e envie o comprovante!
+Apos o pagamento, voce recebera a chave de descriptografia.

@@ -1,0 +1,4 @@
+SenhaFicticia@2026
+TesteSeguranca#123
+ExemploSenha!456
+SuaSenhaAqui@2026
