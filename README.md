@@ -215,4 +215,4 @@ O autor não se responsabiliza por danos ou consequências decorrentes do uso in
 
 *Relatório técnico desenvolvido por **Ícaro Monteiro Fischer**.
  
-Conecte-se comigo no [LinkedIn](https://www.linkedin.com/in/ícaro-monteiro-fischer-b61966395 ).*
+Conecte-se comigo no [LinkedIn](https://www.linkedin.com/in/ícaro-monteiro-fischer-b61966395 ).
