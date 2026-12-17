@@ -1,0 +1,8 @@
+# Arquivos gerados durante a execução
+log.txt
+chave.key
+__pycache__/
+
+# Credenciais
+.env
+.env.*
